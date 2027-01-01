@@ -146,14 +146,14 @@ const RULES = [
 ["D","After a 15-point suspension ends, your demerit points are reduced to:",["7","0","5","10"],"Your record drops to 7 points; more points can mean another suspension."],
 ["D","If you don't surrender your licence after a demerit-point suspension, you can lose it for up to:",["2 years","1 year","3 years","5 years"],"Failing to surrender can mean losing your licence for up to two years."],
 ["D","A G1 or G2 driver who gets 9 or more demerit points in a 2-year period is suspended for:",["60 days","30 days","15 days","1 year"],"Novice drivers: 9+ points means a 60-day suspension."],
-["D","A novice (G1/G2) driver with 2 to 5 demerit points will get:",["A warning letter","A suspension","An interview","A fine"],"2+ points → warning letter; 6+ → interview; 9+ → 60-day suspension."],
-["D","A fully licensed driver with 6 demerit points will:",["Be sent a warning letter","Have their licence suspended","Have their licence cancelled","Get an automatic fine"],"Full G: warning letter at 2+, interview at 9+, suspension at 15+."],
+["D","A novice (G1/G2) driver with 2 to 5 demerit points will get:",["A warning letter","A suspension","An interview","A fine"],"2+ points → warning letter; 6+ → second warning letter; 9+ → 60-day suspension."],
+["D","A fully licensed driver with 6 demerit points will:",["Be sent a warning letter","Have their licence suspended","Have their licence cancelled","Get an automatic fine"],"Full G: warning letter at 6+, second warning letter at 9+, 30-day suspension at 15+."],
 ["D","Failing to remain at the scene of a collision costs how many demerit points?",["7","5","4","3"],"7 points, the highest in the system (same as failing to stop for police)."],
 ["D","Failing to stop for (or fleeing from) a police officer costs:",["7 demerit points","4 demerit points","3 demerit points","2 demerit points"],"7 points, plus heavy fines, jail and a long suspension if you flee."],
 ["D","Careless driving costs how many demerit points?",["6","3","4","2"],"6 points, and possibly a fine up to $2,000, jail up to 6 months and a 2-year suspension."],
 ["D","If convicted of careless driving, you can also get:",["All of these","A fine of up to $2,000","Up to six months in jail","A licence suspension of up to two years"],"Careless driving is serious: all of these can apply."],
 ["D","Speeding 50 km/h or more over the limit costs how many demerit points?",["6","4","3","5"],"6 points (and other heavy penalties)."],
-["D","Speeding 30 to 49 km/h over the limit costs:",["4 demerit points","3 demerit points","6 demerit points","2 demerit points"],"30–49 over = 4 points."],
+["D","Speeding 30 to 49 km/h over the limit costs:",["4 demerit points","3 demerit points","6 demerit points","2 demerit points"],"30–49 over = 4 points. (But 40+ over where the limit is under 80 km/h = 6 points.)"],
 ["D","Speeding 16 to 29 km/h over the limit costs:",["3 demerit points","2 demerit points","4 demerit points","No points"],"16–29 over = 3 points."],
 ["D","Following too closely (tailgating) costs:",["4 demerit points","2 demerit points","3 demerit points","6 demerit points"],"Tailgating = 4 points."],
 ["D","Failing to stop at a pedestrian crossover costs:",["4 demerit points","2 demerit points","3 demerit points","7 demerit points"],"4 points, and fines are doubled in community safety zones."],
@@ -164,18 +164,18 @@ const RULES = [
 ["D","Improper passing costs:",["3 demerit points","2 demerit points","4 demerit points","6 demerit points"],"3 points."],
 ["D","Backing up on a highway, or driving too slowly, costs:",["2 demerit points","3 demerit points","4 demerit points","5 demerit points"],"2 points each."],
 ["D","Not leaving at least 1 metre when passing a cyclist can cost:",["2 demerit points and a fine","No points, only a warning","4 demerit points","6 demerit points"],"2 points plus a fine."],
-["D","Using an HOV lane improperly can cost:",["A fine and 3 demerit points","A warning only","2 demerit points only","A 30-day suspension"],"$110 fine and 3 points."],
+["D","Using an HOV lane improperly can cost:",["A fine and 3 demerit points","A warning only","2 demerit points only","A 30-day suspension"],"$110 fine and 3 points, for example driving alone in an HOV lane during peak hours."],
 ["D","Breaking Ontario's Move Over law (first offence) can cost:",["A fine of $400–$2,000 and 3 demerit points","A $100 fine and 2 points","3 points but no fine","A warning only"],"First offence: $400–$2,000 and 3 points."],
 ["D","If the driver doesn't wear a seatbelt, they can get:",["2 demerit points and a fine","No points","4 demerit points","A licence suspension"],"2 points and a fine."],
 ["D","The driver is responsible for making sure passengers under what age are buckled up?",["16","12","18","21"],"Drivers must ensure passengers under 16 use seatbelts or child seats. 2 points if not."],
 ["D","The first conviction for driving while suspended brings an extra 6-month suspension and:",["A fine of $1,000 to $5,000","No fine","A warning letter","2 demerit points"],"$1,000–$5,000, plus another six months of suspension."],
 ["D","If you flee from police and they have to pursue you, you can face:",["All of these","A fine of up to $25,000","Jail time","A 5-year licence suspension"],"Fleeing police carries all of these."],
 // ---------- Alcohol, drugs & phones ----------
-["A","At what blood alcohol concentration is it a Criminal Code offence to drive?",["Over 0.08% (80 mg per 100 mL)","Over 0.05%","Over 0.02%","Over 0.10%"],"Over 0.08% is criminal. Lower levels can still bring roadside suspensions."],
+["A","At what blood alcohol concentration is it a Criminal Code offence to drive?",["0.08% or more (80 mg per 100 mL)","0.05% or more","0.02% or more","0.10% or more"],"0.08 or more is criminal. Lower levels can still bring roadside suspensions."],
 ["A","Refusing to give a breath sample when police ask:",["Is a criminal offence","Is allowed if you weren't drinking","Only gets a warning","Is a minor ticket"],"Refusal is treated like impaired driving."],
-["A","If your BAC is over 0.08% or you refuse a breath test, you get an immediate roadside licence suspension of:",["90 days","30 days","7 days","24 hours"],"An immediate 90-day suspension (plus vehicle impoundment)."],
+["A","If your BAC is 0.08% or more or you refuse a breath test, you get an immediate roadside licence suspension of:",["90 days","30 days","7 days","24 hours"],"An immediate 90-day suspension (plus vehicle impoundment)."],
 ["A","A first conviction for impaired driving brings a licence suspension of at least:",["1 year","6 months","3 months","2 years"],"Minimum one year for a first conviction."],
-["A","A fully licensed driver with a BAC between 0.05% and 0.08% (first time) gets:",["An immediate 3-day licence suspension","No penalty","A 1-year suspension","A warning only"],"This 'warn range' brings an immediate 3-day suspension the first time."],
+["A","A fully licensed driver with a BAC in the warn range, 0.05 to 0.079 (first time), gets:",["An immediate 7-day licence suspension","An immediate 3-day licence suspension","A 1-year suspension","A warning only"],"Since January 1, 2026 the first 'warn range' suspension is 7 days (it used to be 3), plus a $250 penalty and an 8-hour course. Second time: 14 days. Third: 30 days."],
 ["A","Drivers aged 21 and under must have a blood alcohol level of:",["Zero","Under 0.05%","Under 0.08%","Under 0.02%"],"Zero for all drivers 21 and under, whatever licence they hold."],
 ["A","Are drugs (including cannabis) treated like alcohol for impaired driving?",["Yes, the same penalties apply","No, only alcohol counts","Only illegal drugs count","Only if you crash"],"Drug-impaired driving carries the same penalties as alcohol."],
 ["A","Holding or using a phone while driving is:",["Illegal for all drivers","Legal at red lights","Legal if you're under 50 km/h","Legal for texting only"],"Hand-held devices are banned, even when stopped at a light."],
@@ -268,11 +268,11 @@ const RULES = [
 ["E","On a road divided by a median, a school bus stops with red lights flashing on the other side. You:",["Don't have to stop","Must stop","Must slow to 20 km/h","Must stop only if children are visible"],"Only traffic behind the bus must stop when a median divides the road."],
 ["E","You hear an emergency vehicle's siren behind you on a two-way road. You must:",["Pull to the right as far as possible and stop","Speed up","Keep your speed","Signal it to pass"],"Stay stopped until it passes."],
 ["E","On a one-way street, an emergency vehicle approaches with its siren on. You should:",["Pull to the nearest curb and stop","Pull left only","Slow down only","Keep going"],"On a one-way road, move to the nearest side."],
-["E","Ontario's Move Over law requires you, when passing a stopped emergency vehicle or tow truck with lights flashing, to:",["Slow down and move over a lane if it's safe","Stop behind it","Honk","Speed past quickly"],"Slow down and change lanes away from it when you safely can."],
+["E","Ontario's Move Over law requires you, when passing a stopped emergency vehicle, tow truck or work vehicle with lights flashing, to:",["Slow down and move over a lane if it's safe","Stop behind it","Honk","Speed past quickly"],"Slow down, pass with caution and leave a lane of space if you safely can. Since January 1, 2027 this also covers work vehicles with flashing amber lights."],
 ["E","A streetcar is stopped to load passengers and there's no safety island. You must:",["Stop 2 m behind the rear doors and wait until it's safe","Pass on the left","Honk and pass","Stop behind the streetcar's front"],"Stop 2 m behind the rear-most door where people get on or off."],
 ["E","At a railway crossing with signals warning of a train, stop at least:",["5 metres from the nearest rail","1 metre from the gate","15 metres from the crossing","3 metres from the line"],"Stop at least 5 m from the nearest rail. Never drive around gates."],
 ["E","You must not follow a fire vehicle responding to an alarm within:",["150 metres","50 metres","100 metres","300 metres"],"Stay at least 150 m back."],
-["E","If you are in a collision where someone is injured, or damage is over $2,000, you must:",["Report it to the police immediately","Report it to the MTO within 48 hours","Report it to police within 48 hours","Only exchange information"],"Report right away. Failing to remain at the scene costs 7 points."],
+["E","If you are in a collision where someone is injured, or damage is over $5,000, you must:",["Report it to the police immediately","Report it to the MTO within 48 hours","Report it to police within 48 hours","Only exchange information"],"The damage limit is $5,000 (it was $2,000 before 2025, so ignore older tests). Report right away. Failing to remain at the scene costs 7 points."],
 ["E","A slow-moving vehicle sign (orange triangle with red border) means the vehicle travels under:",["40 km/h","60 km/h","20 km/h","80 km/h"],"Farm and road-maintenance vehicles. Be patient and pass only when safe."],
 // ---------- Night, weather & emergencies ----------
 ["W","By law, headlights must be on from:",["Half an hour before sunset to half an hour after sunrise, and when you can't see 150 m ahead","Sunset to sunrise only","Half an hour after sunset to half an hour before sunrise","Dusk to dawn only"],"Also any time visibility drops below 150 m."],
@@ -288,6 +288,12 @@ const RULES = [
 ["W","If your vehicle hydroplanes on water, you should:",["Ease off the gas without braking until the tires grip","Brake hard","Speed up","Steer sharply"],"Let the car slow down until the tires touch the road again."],
 ["W","Black ice is most likely to form:",["On bridges, overpasses and shaded areas","In sunny areas","On gravel roads only","In tunnels only"],"Bridges and shaded spots freeze first."],
 ["W","When should you wear a seatbelt in Ontario?",["Always","Only on highways","Only in the city","Only in the front seat"],"Always, every seat."],
+// ---------- Added January 1, 2027 (append only: progress is saved by position) ----------
+["E","Since January 1, 2027, which stopped vehicles with flashing amber lights must you slow down and move over for?",["All of these","Garbage and recycling trucks","Highway maintenance and utility vehicles","Roadside assistance vehicles"],"New for 2027: these work vehicles joined emergency vehicles and tow trucks."],
+["E","A hydro truck is stopped on the shoulder with amber lights flashing. The road has two lanes going your way. You should:",["Slow down and leave a lane of space if it's safe","Keep your speed and stay in your lane","Stop behind it until it leaves","Honk and pass quickly"],"Same rule as for police, ambulances, fire trucks and tow trucks. First offence: $400–$2,000 and 3 points."],
+["T","Since January 1, 2027, when may you drive ALONE in an HOV lane on a provincial highway?",["Only outside peak hours","At any time","Never","Only on weekends"],"Restrictions now apply in peak hours only: weekdays 6–10 a.m. and 2–8 p.m., weekends 9 a.m.–9 p.m."],
+["T","During peak hours, how many people (including the driver) must a car have to use an HOV lane?",["At least 2","At least 3","At least 4","Just the driver"],"At least two, counting the driver. Some vehicles, such as buses and motorcycles, are exempt."],
+["E","A school bus ahead has its overhead AMBER lights flashing. This means:",["It is about to stop, so slow down and get ready to stop","It is safe to pass","You must pull over at once","The bus has broken down"],"Flashing amber = preparing to stop. Flashing red or the stop arm out = you must stop."],
 ];
 
 </script>
@@ -389,6 +395,11 @@ function smartSet(pool, n) {
   return shuffle(out);
 }
 
+/* ---------------- rule updates (January 1, 2027) ---------------- */
+const UPDATED = BANK.filter(q => q.sec === "rules" && /damage is over \$5,000|in the warn range|Move Over law requires|since January 1, 2027|HOV lane|hydro truck|overhead AMBER|is it a Criminal Code offence/i.test(q.q));
+// Old answers to changed questions no longer count as learned (runs once)
+if (S.rulesV !== 2027) { UPDATED.forEach(q => delete S.stats[q.id]); S.rulesV = 2027; }
+
 /* ---------------- levels, streaks, badges ---------------- */
 const LEVELS = [[0, "Pedestrian", "🚶"], [100, "Passenger", "🧍"], [250, "Learner", "🔰"], [500, "Parking Lot Pro", "🅿️"], [900, "Side-Street Cruiser", "🚗"],
   [1400, "Main-Street Driver", "🚦"], [2000, "Highway Ready", "🛣️"], [2800, "G1 Ace", "🏅"], [3800, "Road Scholar", "🎓"], [5000, "Licence Legend", "🏆"]];
@@ -481,6 +492,7 @@ function home() {
   </div>
   <button class="go" data-go="smart">▶ Continue learning <span class="small" style="opacity:.7;font-weight:600">· 10 questions</span></button>
   <div class="modes">
+    <button class="card mode" data-go="updates" style="grid-column:1/-1"><span class="ic">🆕</span><b>2027 Rule Updates</b><span>${UPDATED.length} questions on new and changed rules</span></button>
     <button class="card mode" data-go="mock"><span class="ic">🪪</span><b>Mock G1 Exam</b><span>20 signs + 20 rules. Need 16/20 in each.</span></button>
     <button class="card mode" data-go="speed"><span class="ic">⏱️</span><b>Speed Round</b><span>60 seconds. Best: ${S.best.speed}</span></button>
     <button class="card mode" data-go="signs"><span class="ic">🛑</span><b>Signs Drill</b><span>${SIGNS.length} real Ontario signs</span></button>
@@ -491,7 +503,7 @@ function home() {
   <h2>Practice by topic <span style="text-transform:none;letter-spacing:0;font-weight:500">· answered right / total</span></h2>
   <div class="card">${topicRow("SG", q => q.topic === "SG")}${topicRow("SV", q => q.topic === "SV")}${Object.keys(TOPICS).map(k => topicRow(k, q => q.topic === k)).join("")}</div>
   <div class="foot"><span id="sync"></span> · <button id="snd" class="small muted">${S.sound ? "🔊 Sound on" : "🔇 Sound off"}</button> · <kbd>1</kbd>–<kbd>4</kbd> to answer, <kbd>Enter</kbd> for next<br>
-    Based on your study PDFs and the official MTO Driver's Handbook. Always check the latest handbook.</div>`;
+    Based on your study PDFs and the official MTO Driver's Handbook. Rules checked January 1, 2027.</div>`;
   paintSync();
   app.querySelectorAll("[data-go]").forEach(b => b.onclick = () => start(b.dataset.go));
   app.querySelectorAll("[data-topic]").forEach(b => b.onclick = () => start("topic", b.dataset.topic));
@@ -516,6 +528,7 @@ function start(mode, topic) {
   else if (mode === "signs") { list = smartSet(BANK.filter(q => q.sec === "signs"), 10); title = "Signs drill"; }
   else if (mode === "rules") { list = smartSet(BANK.filter(q => q.sec === "rules"), 10); title = "Rules drill"; }
   else if (mode === "topic") { list = smartSet(BANK.filter(q => q.topic === topic), 10); title = TOPIC_NAMES[topic]; }
+  else if (mode === "updates") { list = shuffle(UPDATED); title = "Rule updates"; }
   else if (mode === "fix") {
     list = shuffle(BANK.filter(q => S.stats[q.id] && S.stats[q.id].w > 0 && S.stats[q.id].box < 2)).slice(0, 10); title = "Fix mistakes";
     if (!list.length) { toast("No mistakes to fix. Nice! 🎉"); return; }
